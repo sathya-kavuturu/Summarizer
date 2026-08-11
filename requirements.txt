@@ -1,0 +1,6 @@
+yt-dlp==2024.7.9
+youtube-transcript-api==1.2.4
+selenium==4.35.0
+webdriver-manager==4.0.2
+markdown==3.6
+pypdf==4.3.1
